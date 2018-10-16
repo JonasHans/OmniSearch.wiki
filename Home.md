@@ -5,7 +5,7 @@ Search enginge using the ... dataset.
 
 ### Members
 Jonas van Oenen - 10670947 
-<img src='https://imgur.com/FZ1EJGU'/>
+[Imgur](https://i.imgur.com/FZ1EJGU.jpg)
 
 Steven van Beek - 10292527
 <img src='https://imgur.com/iKMnTpf'/>

@@ -5,8 +5,10 @@ Search enginge using the ... dataset.
 
 ### Members
 Jonas van Oenen - 10670947 
+<img src='https://imgur.com/FZ1EJGU'/>
 
 Steven van Beek - 10292527
+<img src='https://imgur.com/iKMnTpf'/>
 
 ### Presentation slides
 ...

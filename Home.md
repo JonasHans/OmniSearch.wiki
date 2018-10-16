@@ -2,7 +2,7 @@
 
 ## Project Information
 
-### Project members
+### Members
 Jonas van Oenen - 10670947
 Steven van Beek - 10292527
 

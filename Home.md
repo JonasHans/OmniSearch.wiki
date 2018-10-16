@@ -11,7 +11,7 @@ Steven van Beek - 10292527
 ...
 
 ## Table of Contents
-1. [Basic search page](../Basic-search-engine)
+1. [Basic search page](Basic-search-engine)
 2. Advanced search page
 3. Word cloud
 4. Timeline

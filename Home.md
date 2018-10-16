@@ -5,7 +5,7 @@ Search enginge using the ... dataset.
 
 ### Members
 [Jonas van Oenen](https://i.imgur.com/FZ1EJGU.jpg) - 10670947
-***
+
 [Steven van Beek](https://imgur.com/iKMnTpf) - 10292527
 
 ### Presentation slides
@@ -19,4 +19,3 @@ Search enginge using the ... dataset.
 5. Faceted Search
 6. Evalutation
 
-***

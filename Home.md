@@ -4,7 +4,8 @@ Search enginge using the ... dataset.
 ## Project Information
 
 ### Members
-Jonas van Oenen - 10670947
+Jonas van Oenen - 10670947 
+
 Steven van Beek - 10292527
 
 ### Presentation slides

@@ -4,11 +4,8 @@ Search enginge using the ... dataset.
 ## Project Information
 
 ### Members
-Jonas van Oenen - 10670947 
-[Imgur](https://i.imgur.com/FZ1EJGU.jpg)
-
-Steven van Beek - 10292527
-<img src='https://imgur.com/iKMnTpf'/>
+[Jonas van Oenen](https://i.imgur.com/FZ1EJGU.jpg) - 10670947 \n
+[Steven van Beek](https://imgur.com/iKMnTpf) - 10292527
 
 ### Presentation slides
 ...

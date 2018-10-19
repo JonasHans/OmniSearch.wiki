@@ -1,5 +1,5 @@
 # OmniSearch
-Search enginge using the ... dataset. 
+Search engine using the Reuters dataset. The web app is built using the Vue framework, styling done with the bootstrap 4 framework. 
 
 ## Project Information
 

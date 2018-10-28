@@ -19,4 +19,4 @@ Example 2
 ![](./../raw/master/images/basicResult2.PNG)
 
 ## Evaluation / discussion
-The basic search works very well, and is quite flexible in how it handles input. The only downside to our approach is we didn't use extensive text analysing, meaning that we didn't implement stemming for example. On the other hand, we do take stop words into account and use elastic search to filter these out.
+The basic search works very well, and is quite flexible in how it handles input. The only downside to our approach is we didn't use extensive text analysing, meaning that we didn't implement stemming for example. On the other hand, we do take stop words into account and use elastic search to filter these out. Furthermore, the search is very efficient and takes almost no time.

@@ -7,7 +7,7 @@ The query cloud is created using an experimental function of elastic search. Thi
 ![](./../raw/master/images/cloud1.PNG)
 
 ## Result cloud
-The result cloud is far more rudimentary and has been implemented more as an extra feature than core component. Each resulit has a button which toggles the word cloud. For each result article, term frequency is counted, stopwords are removed and the frequencies are normalized. The top 15 words are than represented by a word cloud. An example is shown below, the cloud is somewhat problematic because it contains some very low valuable terms. 
+The result cloud is far more rudimentary and has been implemented more as an extra feature than core component. Each resulit has a button which toggles the word cloud. For each result article, term frequency is counted, stopwords are removed and the frequencies are normalized. The top 15 words are than represented by a word cloud. An example is shown below, the cloud is somewhat problematic because it contains some very low valuable terms. The example was the first result on the query "oil", with title "PALM OIL OUTPUT SEEN DROPPING SHARPLY - OIL WORLD".
 
 ![](./../raw/master/images/cloud2.PNG)
 

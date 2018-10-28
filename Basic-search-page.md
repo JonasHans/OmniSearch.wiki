@@ -11,7 +11,11 @@ The basic search uses the 'simple string query' provided by elastic search. This
 
 ## Examples
 As can be seen below. The basic search returns a list of articles, which have a title and quick summary of the article. We can also see some other things like wordclouds and facets but we will discuss these later. As we can see in the examples, the results are good and adding more words narrows the scope of your search.
+
+Example 1
 ![](./../raw/master/images/basicResult.PNG)
+
+Example 2
 ![](./../raw/master/images/basicResult2.PNG)
 
 ## Evaluation / discussion

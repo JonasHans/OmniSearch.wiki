@@ -1,5 +1,6 @@
 # Faceted search 
 Reuters contains "categories" which include 5 main features. These are respectively: Topic, places, organizations, people and exchanges. The reuters dataset has an external file of categories which was used during indexing to relate articles to categories. The faceted search works as an AND relationship, meaning the more categories you select, the narrower your search becomes.
+![](./../raw/master/images/facet.PNG)
 
 # Example
 This example show the facets for the query "oil". We have selected as a topic "crude" and this gives us 575 results. 

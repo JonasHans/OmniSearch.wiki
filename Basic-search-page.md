@@ -1,9 +1,7 @@
 # Basic search page
 
 The default view of our app shows the basic search page.
-![image](./../raw/master/images/basic.PNG)
-[[./../raw/master/images/basic.PNG|Basic search]]
-./../blob/master/omnisearch-presentatie.pdf
+![](./../raw/master/images/basic.PNG)
 
 ## General indexing
 Before we discuss the basic search page we need to adress some of the work which has been done to accomodate the search. The reuters database which we used for the search contains about 40.000 articles. Each article in our set has a number of tags(title, date etc.). We created a mapping JSON file which contains the tags which we wanted to make searchable in our app. This mapping is used in the elastic search index to read in all the articles. To index our dataset we converted all the articles to a JSON format, doing some text analyses and categorising based on external lists which were also provided in the data set. This JSON is than sent, in bulk, to the elastic search API which reads in all 40.000 documents in about 30 seconds. Now that all our data has been indexed, we can begin to query it via our app. 

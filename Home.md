@@ -14,8 +14,8 @@ Some general remarks on the implementation we have chosen. We used Vue.js to cre
 Can be found [here](./../blob/master/omnisearch-presentatie.pdf)
 
 ## Table of Contents
-1. [Basic search page](Basic-search-engine)
-2. [Advanced search page](Advanced-search-engine)
+1. [Basic search page](Basic-search-page)
+2. [Advanced search page](Advanced-search-page)
 3. [Word cloud](Word-cloud)
 4. [Timeline](Timeline)
 5. [Faceted Search](Faceted-search)

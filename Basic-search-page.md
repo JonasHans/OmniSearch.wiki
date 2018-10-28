@@ -1,7 +1,7 @@
 # Basic search page
 
 The default view of our app shows the basic search page.
-![image](./../../blob/master/images/basic.PNG)
+![image](./../blob/master/images/basic.PNG)
 ../../blob/master/images/basic.PNG|Basic search
 ./../blob/master/omnisearch-presentatie.pdf
 
